@@ -1,0 +1,2 @@
+# Exported web files must stay byte for byte the same.
+docs/** -text

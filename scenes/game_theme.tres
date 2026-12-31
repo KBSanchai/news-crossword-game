@@ -1,0 +1,263 @@
+[gd_resource type="Theme" load_steps=27 format=3]
+
+[ext_resource type="Texture2D" path="res://art/button_gold.png" id="button_gold"]
+[ext_resource type="Texture2D" path="res://art/button_gold_down.png" id="button_gold_down"]
+[ext_resource type="Texture2D" path="res://art/button_red.png" id="button_red"]
+[ext_resource type="Texture2D" path="res://art/button_red_down.png" id="button_red_down"]
+[ext_resource type="Texture2D" path="res://art/key.png" id="key"]
+[ext_resource type="Texture2D" path="res://art/key_down.png" id="key_down"]
+[ext_resource type="Texture2D" path="res://art/row.png" id="row"]
+[ext_resource type="Texture2D" path="res://art/row_down.png" id="row_down"]
+[ext_resource type="Texture2D" path="res://art/board.png" id="board"]
+[ext_resource type="Texture2D" path="res://art/panel.png" id="panel"]
+[ext_resource type="Texture2D" path="res://art/plank.png" id="plank"]
+
+[sub_resource type="FontVariation" id="font"]
+variation_embolden = 0.7
+
+[sub_resource type="StyleBoxTexture" id="button_gold"]
+content_margin_left = 20.0
+content_margin_top = 12.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+texture = ExtResource("button_gold")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[sub_resource type="StyleBoxTexture" id="button_gold_down"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 12.0
+texture = ExtResource("button_gold_down")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[sub_resource type="StyleBoxTexture" id="button_red"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 16.0
+texture = ExtResource("button_red")
+texture_margin_left = 36.0
+texture_margin_top = 36.0
+texture_margin_right = 36.0
+texture_margin_bottom = 36.0
+
+[sub_resource type="StyleBoxTexture" id="button_red_down"]
+content_margin_left = 8.0
+content_margin_top = 16.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+texture = ExtResource("button_red_down")
+texture_margin_left = 36.0
+texture_margin_top = 36.0
+texture_margin_right = 36.0
+texture_margin_bottom = 36.0
+
+[sub_resource type="StyleBoxTexture" id="key"]
+content_margin_left = 6.0
+content_margin_top = 8.0
+content_margin_right = 6.0
+content_margin_bottom = 16.0
+texture = ExtResource("key")
+texture_margin_left = 36.0
+texture_margin_top = 36.0
+texture_margin_right = 36.0
+texture_margin_bottom = 36.0
+
+[sub_resource type="StyleBoxTexture" id="key_down"]
+content_margin_left = 6.0
+content_margin_top = 16.0
+content_margin_right = 6.0
+content_margin_bottom = 8.0
+texture = ExtResource("key_down")
+texture_margin_left = 36.0
+texture_margin_top = 36.0
+texture_margin_right = 36.0
+texture_margin_bottom = 36.0
+
+[sub_resource type="StyleBoxTexture" id="row"]
+content_margin_left = 26.0
+content_margin_top = 16.0
+content_margin_right = 26.0
+content_margin_bottom = 24.0
+texture = ExtResource("row")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[sub_resource type="StyleBoxTexture" id="row_down"]
+content_margin_left = 26.0
+content_margin_top = 24.0
+content_margin_right = 26.0
+content_margin_bottom = 16.0
+texture = ExtResource("row_down")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[sub_resource type="StyleBoxTexture" id="row_on"]
+content_margin_left = 26.0
+content_margin_top = 24.0
+content_margin_right = 26.0
+content_margin_bottom = 16.0
+texture = ExtResource("button_gold_down")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[sub_resource type="StyleBoxTexture" id="board"]
+content_margin_left = 32.0
+content_margin_top = 32.0
+content_margin_right = 32.0
+content_margin_bottom = 32.0
+texture = ExtResource("board")
+texture_margin_left = 70.0
+texture_margin_top = 70.0
+texture_margin_right = 70.0
+texture_margin_bottom = 70.0
+
+[sub_resource type="StyleBoxTexture" id="panel"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+texture = ExtResource("panel")
+texture_margin_left = 60.0
+texture_margin_top = 60.0
+texture_margin_right = 60.0
+texture_margin_bottom = 60.0
+
+[sub_resource type="StyleBoxTexture" id="page"]
+content_margin_left = 30.0
+content_margin_top = 30.0
+content_margin_right = 30.0
+content_margin_bottom = 30.0
+texture = ExtResource("panel")
+texture_margin_left = 60.0
+texture_margin_top = 60.0
+texture_margin_right = 60.0
+texture_margin_bottom = 60.0
+
+[sub_resource type="StyleBoxTexture" id="plank"]
+content_margin_left = 26.0
+content_margin_top = 10.0
+content_margin_right = 26.0
+content_margin_bottom = 10.0
+texture = ExtResource("plank")
+texture_margin_left = 60.0
+texture_margin_top = 60.0
+texture_margin_right = 60.0
+texture_margin_bottom = 60.0
+
+[sub_resource type="StyleBoxFlat" id="badge"]
+content_margin_left = 22.0
+content_margin_top = 4.0
+content_margin_right = 22.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 0.953, 0.824, 1)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+
+[sub_resource type="StyleBoxTexture" id="score"]
+content_margin_left = 10.0
+content_margin_top = 16.0
+content_margin_right = 10.0
+content_margin_bottom = 24.0
+texture = ExtResource("row")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[sub_resource type="StyleBoxTexture" id="my_score"]
+content_margin_left = 10.0
+content_margin_top = 12.0
+content_margin_right = 10.0
+content_margin_bottom = 20.0
+texture = ExtResource("button_gold")
+texture_margin_left = 40.0
+texture_margin_top = 40.0
+texture_margin_right = 40.0
+texture_margin_bottom = 40.0
+
+[resource]
+default_font = SubResource("font")
+default_font_size = 42
+Label/colors/font_color = Color(0.231, 0.122, 0.059, 1)
+Button/colors/font_color = Color(0.231, 0.122, 0.059, 1)
+Button/colors/font_hover_color = Color(0.231, 0.122, 0.059, 1)
+Button/colors/font_focus_color = Color(0.231, 0.122, 0.059, 1)
+Button/colors/font_pressed_color = Color(0.231, 0.122, 0.059, 1)
+Button/colors/font_hover_pressed_color = Color(0.231, 0.122, 0.059, 1)
+Button/font_sizes/font_size = 46
+Button/styles/normal = SubResource("button_gold")
+Button/styles/hover = SubResource("button_gold")
+Button/styles/pressed = SubResource("button_gold_down")
+Button/styles/hover_pressed = SubResource("button_gold_down")
+KeyButton/base_type = &"Button"
+KeyButton/colors/font_color = Color(0.231, 0.122, 0.059, 1)
+KeyButton/colors/font_hover_color = Color(0.231, 0.122, 0.059, 1)
+KeyButton/colors/font_focus_color = Color(0.231, 0.122, 0.059, 1)
+KeyButton/colors/font_pressed_color = Color(0.231, 0.122, 0.059, 1)
+KeyButton/colors/font_hover_pressed_color = Color(0.231, 0.122, 0.059, 1)
+KeyButton/font_sizes/font_size = 56
+KeyButton/styles/normal = SubResource("key")
+KeyButton/styles/hover = SubResource("key")
+KeyButton/styles/pressed = SubResource("key_down")
+KeyButton/styles/hover_pressed = SubResource("key_down")
+DeleteButton/base_type = &"Button"
+DeleteButton/colors/font_color = Color(1, 1, 1, 1)
+DeleteButton/colors/font_hover_color = Color(1, 1, 1, 1)
+DeleteButton/colors/font_focus_color = Color(1, 1, 1, 1)
+DeleteButton/colors/font_pressed_color = Color(1, 1, 1, 1)
+DeleteButton/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+DeleteButton/font_sizes/font_size = 35
+DeleteButton/styles/normal = SubResource("button_red")
+DeleteButton/styles/hover = SubResource("button_red")
+DeleteButton/styles/pressed = SubResource("button_red_down")
+DeleteButton/styles/hover_pressed = SubResource("button_red_down")
+DeleteButton/colors/font_outline_color = Color(0.231, 0.122, 0.059, 1)
+DeleteButton/constants/outline_size = 10
+Card/base_type = &"PanelContainer"
+Card/styles/panel = SubResource("row")
+MyScore/base_type = &"PanelContainer"
+MyScore/styles/panel = SubResource("my_score")
+Score/base_type = &"PanelContainer"
+Score/styles/panel = SubResource("score")
+ClueRow/base_type = &"Button"
+ClueRow/colors/font_color = Color(0.231, 0.122, 0.059, 1)
+ClueRow/colors/font_hover_color = Color(0.231, 0.122, 0.059, 1)
+ClueRow/colors/font_focus_color = Color(0.231, 0.122, 0.059, 1)
+ClueRow/colors/font_pressed_color = Color(0.231, 0.122, 0.059, 1)
+ClueRow/colors/font_hover_pressed_color = Color(0.231, 0.122, 0.059, 1)
+ClueRow/constants/h_separation = 16
+ClueRow/font_sizes/font_size = 42
+ClueRow/styles/normal = SubResource("row")
+ClueRow/styles/hover = SubResource("row")
+ClueRow/styles/pressed = SubResource("row_on")
+ClueRow/styles/hover_pressed = SubResource("row_on")
+Board/base_type = &"PanelContainer"
+Board/styles/panel = SubResource("board")
+ClueBar/base_type = &"PanelContainer"
+ClueBar/styles/panel = SubResource("panel")
+Page/base_type = &"PanelContainer"
+Page/styles/panel = SubResource("page")
+Plank/base_type = &"PanelContainer"
+Plank/styles/panel = SubResource("plank")
+Badge/base_type = &"PanelContainer"
+Badge/styles/panel = SubResource("badge")
+OnWood/base_type = &"Label"
+OnWood/colors/font_color = Color(1, 0.953, 0.824, 1)
+OnWood/colors/font_outline_color = Color(0.231, 0.122, 0.059, 1)
+OnWood/constants/outline_size = 10

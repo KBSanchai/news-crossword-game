@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "E########",
+    "FARAGE###",
+    "I#A##D###",
+    "R#S##W##C",
+    "A#H##A##O",
+    "##FLORIDA",
+    "##O##D##T",
+    "##R###VUE",
+    "MADLEY##S"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "EFIRA",
+      "clue": "Actor discussing her insecurity and language studies.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "FARAGE",
+      "clue": "Reform politician criticized alongside Badenoch over Cuba silence.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "RASHFORD",
+      "clue": "Forward praised by his teammate for playing with happiness.",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "EDWARD",
+      "clue": "Actor starring alongside Cruz in a crisis-couple film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "COATES",
+      "clue": "Gambling billionaire whose huge pay package extended her massive fortune.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "FLORIDA",
+      "clue": "Sunshine state location of a record-breaking multi-million dollar coastal mansion.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "answer": "VUE",
+      "clue": "European picture-house operator whose boss reflected on tough post-lockdown restructuring.",
+      "topic": "entertainment",
+      "source": {
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MADLEY",
+      "clue": "Match official who awarded a penalty and later dismissed Mings.",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "8A",
+          "guess": "MADLEY"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "1D",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "5D",
+          "guess": "COATES"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "2A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "7A",
+          "guess": "VUE"
+        },
+        {
+          "word": "4D",
+          "guess": "EDWARD"
+        },
+        {
+          "word": "6A",
+          "guess": "FLORIDA"
+        },
+        {
+          "word": "5D",
+          "guess": "COATES"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "5D",
+          "guess": "COATES"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "FLORIDA"
+        },
+        {
+          "word": "1D",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "8A",
+          "guess": "MADLEY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

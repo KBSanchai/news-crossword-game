@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##GABRIEL",
+    "####E#R#O",
+    "##VILLA#N",
+    "#H##F#N#D",
+    "#A#BALI#O",
+    "#R##S#A#N",
+    "BRIXTON##",
+    "#I#######",
+    "#S#######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GABRIEL",
+      "clue": "Teenage forward who departed Old Trafford for the Spanish capital.",
+      "topic": "sports",
+      "source": {
+        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BELFAST",
+      "clue": "Northern Irish city where a music writer catches buses and finds solace in hospital wards.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "IRANIAN",
+      "clue": "Pegah Ahangarani directs a powerfully personal documentary about her homeland's troubled history.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LONDON",
+      "clue": "Huế City was recreated inside an abandoned gasworks in the eastern part of this British capital.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "VILLA",
+      "clue": "Midlands club challenging a defender's dismissal following a fixture against the Reds.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "HARRIS",
+      "clue": "Octogenarian Derek who successfully fought to save his Norfolk village's payphone.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "BALI",
+      "clue": "Indonesian resort island that hosted ICC board meetings regarding sliding broadcast values.",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BRIXTON",
+      "clue": "South London district where an educational institution improved lunches and grades.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The food industry needs its own tobacco moment | Letters",
+        "url": "https://www.theguardian.com/business/2026/dec/31/the-food-industry-needs-its-own-tobacco-moment",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABRIEL"
+        },
+        {
+          "word": "5A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABRIEL"
+        },
+        {
+          "word": "2D",
+          "guess": "BELFAST"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "5A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        },
+        {
+          "word": "8A",
+          "guess": "BRIXTON"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABRIEL"
+        },
+        {
+          "word": "5A",
+          "guess": "ASTON"
+        },
+        {
+          "word": "8A",
+          "guess": "BRIXTON"
+        },
+        {
+          "word": "6D",
+          "guess": "HARRIS"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        },
+        {
+          "word": "2D",
+          "guess": "BELFAST"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

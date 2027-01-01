@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##B#PRICE",
+    "##U#####X",
+    "FARKE###O",
+    "##N#V###D",
+    "##H#E#T#U",
+    "#WARRIORS",
+    "##M#T#S##",
+    "####O#C##",
+    "#CORNWALL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "UK leader cautious following American strikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "PRICE",
+      "clue": "Vocalist reaching her centenary",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EXODUS",
+      "clue": "Mass departure from an industrialised metropolis",
+      "topic": "current_affairs",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "FARKE",
+      "clue": "Coach leading the Yorkshire football club",
+      "topic": "sports",
+      "source": {
+        "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+        "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "EVERTON",
+      "clue": "Resilient Merseyside side frustrating opponents",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "TOSCA",
+      "clue": "Puccini broadcast featuring a historic TV milestone",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "WARRIORS",
+      "clue": "San Francisco basketball team making a blockbuster trade",
+      "topic": "sports",
+      "source": {
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CORNWALL",
+      "clue": "South-west English county benefiting from internal migration",
+      "topic": "current_affairs",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "FARKE"
+        },
+        {
+          "word": "7A",
+          "guess": "WARRIORS"
+        },
+        {
+          "word": "2A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "EXODUS"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "6D",
+          "guess": "TOSCA"
+        },
+        {
+          "word": "8A",
+          "guess": "CORNWALL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "EXODUS"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "6D",
+          "guess": "TOSCA"
+        },
+        {
+          "word": "7A",
+          "guess": "WARRIORS"
+        },
+        {
+          "word": "1D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "FARKE"
+        },
+        {
+          "word": "8A",
+          "guess": "CORNWALL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "WARRIORS"
+        },
+        {
+          "word": "8A",
+          "guess": "CORNWALL"
+        },
+        {
+          "word": "2A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "EXODUS"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "6D",
+          "guess": "TOSCA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

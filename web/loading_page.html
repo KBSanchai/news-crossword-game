@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+		<title>$GODOT_PROJECT_NAME</title>
+		<!-- Shown while the game downloads. Everything is drawn right here, with no
+		     pictures or fonts to fetch, so it appears before the big files arrive.
+		     Godot replaces the words that start with a dollar sign when exporting. -->
+		<style>
+/* One crossword square. Everything is sized from it, so all screens fit. */
+:root { --s: min(9vw, 8.5vh, 46px); }
+
+html, body, #canvas { margin: 0; padding: 0; border: 0; }
+body { background: #17573f; overflow: hidden; touch-action: none; }
+#canvas { display: block; }
+#canvas:focus { outline: none; }
+
+#loading {
+	position: fixed;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: calc(var(--s) * .55);
+	padding: env(safe-area-inset-top) 12px env(safe-area-inset-bottom);
+	background: radial-gradient(circle at 50% 42%, #23765a, #17573f 55%, #0f3f2e);
+	color: #fff3d2;
+	font-family: "Noto Sans", "Segoe UI", Roboto, system-ui, sans-serif;
+	text-align: center;
+	transition: opacity .25s;
+}
+#loading.done { opacity: 0; pointer-events: none; }
+
+#board {
+	display: grid;
+	grid-template: repeat(4, var(--s)) / repeat(9, var(--s));
+	gap: calc(var(--s) * .08);
+	padding: calc(var(--s) * .3);
+	border: calc(var(--s) * .16) solid #6e3a1c;
+	border-radius: calc(var(--s) * .3);
+	background: repeating-linear-gradient(92deg, #dda463 0 9px, #d59a58 9px 15px, #e2ab6b 15px 26px);
+	box-shadow: 0 0 0 2px #3b1f0f, 0 calc(var(--s) * .16) 0 #3b1f0f;
+}
+.tile {
+	display: grid;
+	place-items: center;
+	border-radius: calc(var(--s) * .18);
+	background: #6b4023;
+	box-shadow: inset 0 calc(var(--s) * .09) 0 #4b2a14;
+	color: transparent;
+	font-size: calc(var(--s) * .62);
+	font-weight: 800;
+	line-height: 1;
+}
+.tile.on {
+	background: var(--paint);
+	box-shadow: 0 0 0 1.5px #3b1f0f, inset 0 calc(var(--s) * -.1) 0 rgba(59, 31, 15, .28);
+	color: #3b1f0f;
+	animation: pop .22s ease-out;
+}
+@keyframes pop { 40% { transform: translateY(-12%) scale(1.12); } }
+
+#text { margin: 0; font-size: 20px; font-weight: 700; }
+#hint { margin: 0; max-width: 21em; font-size: 16px; line-height: 1.4; }
+#again {
+	min-width: 180px;
+	min-height: 52px;
+	border: 2px solid #3b1f0f;
+	border-radius: 14px;
+	background: linear-gradient(#ffd257, #f5a623);
+	box-shadow: 0 4px 0 #a8620f;
+	color: #3b1f0f;
+	font: inherit;
+	font-size: 18px;
+	font-weight: 700;
+	cursor: pointer;
+}
+#again:focus-visible { outline: 3px solid #fffdf4; outline-offset: 3px; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+	.tile.on { animation: none; }
+	#loading { transition: none; }
+}
+		</style>
+		$GODOT_HEAD_INCLUDE
+	</head>
+	<body>
+		<canvas id="canvas">This browser is too old to show the game.</canvas>
+
+		<div id="loading">
+			<div id="board" role="progressbar" aria-label="Loading News Crossword" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+			<p id="text" role="status">Loading</p>
+			<p id="hint">The first visit takes a little longer. Next time it opens quickly.</p>
+			<button id="again" type="button" hidden>Try again</button>
+			<noscript>Please turn on JavaScript to play.</noscript>
+		</div>
+
+		<script>
+// The two words cross at W. Tiles fill in this order as the download grows.
+const board = document.getElementById('board');
+const tiles = [];
+function addTile(letter, column, row, paint) {
+	const tile = document.createElement('div');
+	tile.className = 'tile';
+	tile.textContent = letter;
+	tile.style.gridArea = row + ' / ' + column;
+	tile.style.setProperty('--paint', paint);
+	tile.setAttribute('aria-hidden', 'true');
+	board.appendChild(tile);
+	tiles.push(tile);
+}
+[...'CROSSWORD'].forEach((letter, i) => addTile(letter, i + 1, 3, '#ff9ac6'));
+addTile('N', 6, 1, '#8ede6f');
+addTile('E', 6, 2, '#8ede6f');
+addTile('S', 6, 4, '#8ede6f');
+
+const text = document.getElementById('text');
+const hint = document.getElementById('hint');
+const again = document.getElementById('again');
+const FIRST_VISIT = hint.textContent;
+again.addEventListener('click', () => location.reload());
+
+function showProgress(part) {
+	// Rounded down, so the board is only complete when the download is.
+	const percent = Math.floor(Math.min(part, 1) * 100);
+	const filled = Math.floor(Math.min(part, 1) * tiles.length);
+	tiles.forEach((tile, i) => tile.classList.toggle('on', i < filled));
+	board.setAttribute('aria-valuenow', percent);
+	const words = percent < 100 ? 'Loading ' + percent + '%' : 'Almost ready...';
+	if (text.textContent !== words) {
+		text.textContent = words;
+	}
+}
+
+function showProblem(title, help, canRetry) {
+	text.textContent = title;
+	hint.textContent = help;
+	again.hidden = !canRetry;
+}
+		</script>
+		<script src="$GODOT_URL"></script>
+		<script>
+const GODOT_CONFIG = $GODOT_CONFIG;
+const GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
+
+(function () {
+	// With no news from the download for this long, offer a way out.
+	const QUIET_MS = 20000;
+	let ended = false; // started or failed: nothing may change the page any more
+	let quietTimer = 0;
+
+	function fail(title, help, canRetry) {
+		if (!ended) {
+			ended = true;
+			clearTimeout(quietTimer);
+			showProblem(title, help, canRetry);
+		}
+	}
+	const failDownload = () => fail('The game could not load',
+		'Check your internet connection, then try again.', true);
+
+	function watchForQuiet() {
+		clearTimeout(quietTimer);
+		quietTimer = setTimeout(() => {
+			hint.textContent = 'This is taking a while. You can keep waiting, or try again.';
+			again.hidden = false;
+		}, QUIET_MS);
+	}
+
+	if (typeof Engine === 'undefined') {
+		failDownload();
+		return;
+	}
+	const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+	if (missing.length > 0) {
+		console.error('Missing browser features:', missing);
+		fail('This browser cannot run the game',
+			'Update your browser, or try the newest Chrome, Edge, Firefox or Safari.', false);
+		return;
+	}
+
+	// Godot does not pass on every failed download, for example of its engine file.
+	// Those only show up here, and without this the page would wait forever.
+	window.addEventListener('unhandledrejection', failDownload);
+	watchForQuiet();
+	new Engine(GODOT_CONFIG).startGame({
+		onProgress: (current, total) => {
+			if (!ended && total > 0) {
+				again.hidden = true;
+				hint.textContent = FIRST_VISIT;
+				showProgress(current / total);
+				watchForQuiet();
+			}
+		},
+	}).then(() => {
+		ended = true;
+		clearTimeout(quietTimer);
+		window.removeEventListener('unhandledrejection', failDownload);
+		const loading = document.getElementById('loading');
+		loading.classList.add('done');
+		setTimeout(() => loading.remove(), 300);
+	}, (error) => {
+		// The technical reason goes to the console; players get something they can act on.
+		console.error(error);
+		failDownload();
+	});
+}());
+		</script>
+	</body>
+</html>

@@ -324,7 +324,7 @@ func _test_whole_game() -> void:
 	_check("results open", results.visible, true)
 	await create_timer(0.4).timeout
 	var confetti: Confetti = results.get_node("%Confetti")
-	_check("confetti lands within 0.4 seconds and stays", [confetti.progress, confetti.pieces.size()], [1.0, Confetti.PIECES])
+	_check("confetti lands within 0.4 seconds and rests", [confetti.progress, confetti.pieces.size()], [1.0, Confetti.PIECES])
 	_check("finishing tune", Sounds.last_played, "finish")
 	_check("confetti lands beside the words, not on them", _confetti_on_text(results, confetti), 0)
 	var text: String = _text_in(results)
@@ -332,6 +332,9 @@ func _test_whole_game() -> void:
 	_check("AI scores come from the file", [text.contains("Sports fan|5|of 8 words"), text.contains("Entertainment fan|-|no data"), text.contains("Current affairs fan|-|no data")], [true, true, true])
 	_check("every answer is listed", fixture.words.all(func(w: Dictionary) -> bool: return text.contains(w.answer) and text.contains(w.source.title)), true)
 	await _save_picture("results")
+	await create_timer(Confetti.REST + 0.6).timeout
+	_check("confetti is gone after the celebration", confetti.pieces.size(), 0)
+	await _save_picture("results_after")
 	# Swap the browser for a note, so the test does not open a web page.
 	for link: Dictionary in results.story_chosen.get_connections():
 		results.story_chosen.disconnect(link.callable)

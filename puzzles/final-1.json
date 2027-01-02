@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-29",
+  "news_date": "2026-12-30",
   "grid": [
-    "##B#PRICE",
-    "##U#####X",
-    "FARKE###O",
-    "##N#V###D",
-    "##H#E#T#U",
-    "#WARRIORS",
-    "##M#T#S##",
-    "####O#C##",
-    "#CORNWALL"
+    "ARBROATH#",
+    "N#E###R##",
+    "D#D###A##",
+    "E#I###I#P",
+    "RENAULT#E",
+    "S#G###O#T",
+    "O#H#MARIE",
+    "N#A###S#R",
+    "#OMDIA###"
   ],
   "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ARBROATH",
+      "clue": "Scottish town where firefighter Alan Soutar is based when not playing darts.",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "BURNHAM",
-      "clue": "UK leader cautious following American strikes",
-      "topic": "current_affairs",
+      "col": 1,
+      "answer": "ANDERSON",
+      "clue": "Gary aims to become the oldest PDC world champion.",
+      "topic": "sports",
       "source": {
-        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
-        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
-        "published_date": "2026-12-29"
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
+      "id": "2D",
+      "direction": "down",
       "row": 1,
-      "col": 5,
-      "answer": "PRICE",
-      "clue": "Vocalist reaching her centenary",
-      "topic": "entertainment",
+      "col": 3,
+      "answer": "BEDINGHAM",
+      "clue": "David seized his chance with 182 after replacing Zubayr Hamza.",
+      "topic": "sports",
       "source": {
-        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
-        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
-        "published_date": "2026-12-29"
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "3D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "EXODUS",
-      "clue": "Mass departure from an industrialised metropolis",
-      "topic": "current_affairs",
-      "source": {
-        "title": "London has had biggest exodus of residents among global capitals, says OECD",
-        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "FARKE",
-      "clue": "Coach leading the Yorkshire football club",
-      "topic": "sports",
-      "source": {
-        "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
-        "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "answer": "EVERTON",
-      "clue": "Resilient Merseyside side frustrating opponents",
-      "topic": "sports",
-      "source": {
-        "title": "Manchester City drop Donnarumma then two points at improved Everton",
-        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
       "col": 7,
-      "answer": "TOSCA",
-      "clue": "Puccini broadcast featuring a historic TV milestone",
+      "answer": "TRAITORS",
+      "clue": "Hannah Fry asks why this secret genius TV show ended up being her job.",
       "topic": "entertainment",
       "source": {
-        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
-        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
-        "published_date": "2026-12-29"
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "PETER",
+      "clue": "Denise Coates's father who is part of the wealthy family rich list.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "RENAULT",
+      "clue": "Car maker led by Luca de Meo for five years before he moved to luxury fashion.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "MARIE",
+      "clue": "The overworked care home manager studied in Japan in the film All of a Sudden.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "WARRIORS",
-      "clue": "San Francisco basketball team making a blockbuster trade",
-      "topic": "sports",
-      "source": {
-        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
-        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
       "row": 9,
       "col": 2,
-      "answer": "CORNWALL",
-      "clue": "South-west English county benefiting from internal migration",
-      "topic": "current_affairs",
+      "answer": "OMDIA",
+      "clue": "According to this media analyst firm, 2025 was the best year for box office since 2019.",
+      "topic": "entertainment",
       "source": {
-        "title": "London has had biggest exodus of residents among global capitals, says OECD",
-        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-        "published_date": "2026-12-29"
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
       }
     }
   ],
@@ -131,75 +131,75 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "ARBROATH"
+        },
+        {
           "word": "1D",
-          "guess": "BURNHAM"
+          "guess": "ANDERSON"
         },
         {
-          "word": "4A",
-          "guess": "FARKE"
-        },
-        {
-          "word": "7A",
-          "guess": "WARRIORS"
-        },
-        {
-          "word": "2A",
-          "guess": "PRICE"
+          "word": "2D",
+          "guess": "BEDINGHAM"
         },
         {
           "word": "3D",
-          "guess": "EXODUS"
+          "guess": "TRAITORS"
         },
         {
-          "word": "5D",
-          "guess": "EVERTON"
+          "word": "4D",
+          "guess": "PETER"
         },
         {
-          "word": "6D",
-          "guess": "TOSCA"
+          "word": "5A",
+          "guess": "RENAULT"
         },
         {
-          "word": "8A",
-          "guess": "CORNWALL"
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "PRICE"
+          "word": "1D",
+          "guess": "ANDERSON"
         },
         {
-          "word": "3D",
-          "guess": "EXODUS"
+          "word": "2D",
+          "guess": "BEDINGHAM"
         },
         {
-          "word": "5D",
-          "guess": "EVERTON"
-        },
-        {
-          "word": "6D",
-          "guess": "TOSCA"
+          "word": "6A",
+          "guess": "MARIE"
         },
         {
           "word": "7A",
-          "guess": "WARRIORS"
+          "guess": "OMDIA"
         },
         {
-          "word": "1D",
-          "guess": "BURNHAM"
+          "word": "3D",
+          "guess": "TRAITORS"
         },
         {
-          "word": "4A",
-          "guess": "FARKE"
+          "word": "1A",
+          "guess": "ARBROATH"
         },
         {
-          "word": "8A",
-          "guess": "CORNWALL"
+          "word": "4D",
+          "guess": "PETER"
+        },
+        {
+          "word": "5A",
+          "guess": "RENAULT"
         }
       ],
       "gave_up": false,
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "BURNHAM"
-        },
-        {
-          "word": "7A",
-          "guess": "WARRIORS"
-        },
-        {
-          "word": "8A",
-          "guess": "CORNWALL"
-        },
-        {
-          "word": "2A",
-          "guess": "PRICE"
+          "word": "2D",
+          "guess": "BEDINGHAM"
         },
         {
           "word": "3D",
-          "guess": "EXODUS"
+          "guess": "TRAITORS"
         },
         {
-          "word": "5D",
-          "guess": "EVERTON"
+          "word": "5A",
+          "guess": "RENAULT"
         },
         {
-          "word": "6D",
-          "guess": "TOSCA"
+          "word": "4D",
+          "guess": "PETER"
         },
         {
-          "word": "4A",
+          "word": "1D",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     }
   ]
 }

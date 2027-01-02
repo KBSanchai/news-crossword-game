@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-3",
-  "news_date": "2026-12-31",
+  "news_date": "2027-01-01",
   "grid": [
-    "##GABRIEL",
-    "####E#R#O",
-    "##VILLA#N",
-    "#H##F#N#D",
-    "#A#BALI#O",
-    "#R##S#A#N",
-    "BRIXTON##",
-    "#I#######",
-    "#S#######"
+    "##C######",
+    "#CHINA#M#",
+    "##E##F#A#",
+    "HARMER#B#",
+    "###O#I#U#",
+    "###R#C#H#",
+    "HURGHADA#",
+    "###A###Y#",
+    "#PUNK####"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
       "col": 3,
-      "answer": "GABRIEL",
-      "clue": "Teenage forward who departed Old Trafford for the Spanish capital.",
-      "topic": "sports",
+      "answer": "CHER",
+      "clue": "Performer putting fans out of their misery with part two of her autobiography",
+      "topic": "entertainment",
       "source": {
-        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
-        "published_date": "2026-12-31"
+        "title": "Books to look out for in 2027 – nonfiction",
+        "url": "https://www.theguardian.com/culture/2027/jan/01/books-to-look-out-for-in-2027-nonfiction",
+        "published_date": "2027-01-01"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "BELFAST",
-      "clue": "Northern Irish city where a music writer catches buses and finds solace in hospital wards.",
-      "topic": "entertainment",
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "CHINA",
+      "clue": "A major Asian power proposed new rules to govern runaway artificial intelligence models.",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
-        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
-        "published_date": "2026-12-31"
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "IRANIAN",
-      "clue": "Pegah Ahangarani directs a powerfully personal documentary about her homeland's troubled history.",
-      "topic": "entertainment",
+      "row": 2,
+      "col": 6,
+      "answer": "AFRICA",
+      "clue": "Southern nation returns to happy hunting ground against England",
+      "topic": "sports",
       "source": {
-        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
-        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
-        "published_date": "2026-12-31"
+        "title": "England stuck on No 3 for decider as South Africa return to happy hunting ground",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/england-stuck-on-no-3-for-decider-as-south-africa-return-to-happy-hunting-ground",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "LONDON",
-      "clue": "Huế City was recreated inside an abandoned gasworks in the eastern part of this British capital.",
+      "row": 2,
+      "col": 8,
+      "answer": "MABUHAY",
+      "clue": "San Francisco gardens where Graham watched bands play",
       "topic": "entertainment",
       "source": {
-        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
-        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
-        "published_date": "2026-12-31"
+        "title": "Punk, class and creating a riot of one’s own | Letters",
+        "url": "https://www.theguardian.com/music/2027/jan/01/punk-class-and-creating-a-riot-of-ones-own",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "VILLA",
-      "clue": "Midlands club challenging a defender's dismissal following a fixture against the Reds.",
+      "row": 4,
+      "col": 1,
+      "answer": "HARMER",
+      "clue": "Off-spinner who took 10 wickets when Australia visited in October",
       "topic": "sports",
       "source": {
-        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-        "published_date": "2026-12-31"
+        "title": "England stuck on No 3 for decider as South Africa return to happy hunting ground",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/england-stuck-on-no-3-for-decider-as-south-africa-return-to-happy-hunting-ground",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "6D",
       "direction": "down",
       "row": 4,
-      "col": 2,
-      "answer": "HARRIS",
-      "clue": "Octogenarian Derek who successfully fought to save his Norfolk village's payphone.",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "MORGAN",
+      "clue": "FPL player who selected and captained João Pedro before Chelsea's win over Coventry",
+      "topic": "sports",
       "source": {
-        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-        "published_date": "2026-12-31"
+        "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
+        "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 5,
-      "col": 4,
-      "answer": "BALI",
-      "clue": "Indonesian resort island that hosted ICC board meetings regarding sliding broadcast values.",
-      "topic": "sports",
+      "row": 7,
+      "col": 1,
+      "answer": "HURGHADA",
+      "clue": "Egyptian resort city seeing a notable surge in holiday bookings alongside Sharm el-Sheikh.",
+      "topic": "current_affairs",
       "source": {
-        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
-        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
-        "published_date": "2026-12-31"
+        "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+        "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "BRIXTON",
-      "clue": "South London district where an educational institution improved lunches and grades.",
-      "topic": "current_affairs",
+      "row": 9,
+      "col": 2,
+      "answer": "PUNK",
+      "clue": "Golden anniversary of a raw musical rebellion that still echoes loudly today",
+      "topic": "entertainment",
       "source": {
-        "title": "The food industry needs its own tobacco moment | Letters",
-        "url": "https://www.theguardian.com/business/2026/dec/31/the-food-industry-needs-its-own-tobacco-moment",
-        "published_date": "2026-12-31"
+        "title": "Punk, class and creating a riot of one’s own | Letters",
+        "url": "https://www.theguardian.com/music/2027/jan/01/punk-class-and-creating-a-riot-of-ones-own",
+        "published_date": "2027-01-01"
       }
     }
   ],
@@ -131,71 +131,110 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "GABRIEL"
+          "word": "2A",
+          "guess": "CHINA"
         },
         {
           "word": "5A",
-          "guess": "VILLA"
+          "guess": "HARMER"
         },
         {
-          "word": "7A",
-          "guess": "BALI"
+          "word": "1D",
+          "guess": "CHER"
         },
         {
           "word": "3D",
-          "guess": "IRANIAN"
+          "guess": "AFRICA"
         },
         {
-          "word": "4D",
-          "guess": "LONDON"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
+          "word": "7A",
+          "guess": "HURGHADA"
         },
         {
           "word": "8A",
+          "guess": "PUNK"
+        },
+        {
+          "word": "6D",
+          "guess": "MORGAN"
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "GABRIEL"
+          "word": "1D",
+          "guess": "CHER"
         },
         {
-          "word": "2D",
-          "guess": "BELFAST"
-        },
-        {
-          "word": "3D",
-          "guess": "IRANIAN"
+          "word": "2A",
+          "guess": "CHINA"
         },
         {
           "word": "4D",
-          "guess": "LONDON"
-        },
-        {
-          "word": "5A",
-          "guess": "VILLA"
-        },
-        {
-          "word": "7A",
-          "guess": "BALI"
+          "guess": "MABUHAY"
         },
         {
           "word": "8A",
-          "guess": "BRIXTON"
+          "guess": "PUNK"
+        },
+        {
+          "word": "3D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "7A",
+          "guess": "HURGHADA"
+        },
+        {
+          "word": "8A",
+          "guess": "PUNK"
+        },
+        {
+          "word": "3D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
         },
         {
           "word": "6D",
@@ -203,46 +242,7 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 7
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "1A",
-          "guess": "GABRIEL"
-        },
-        {
-          "word": "5A",
-          "guess": "ASTON"
-        },
-        {
-          "word": "8A",
-          "guess": "BRIXTON"
-        },
-        {
-          "word": "6D",
-          "guess": "HARRIS"
-        },
-        {
-          "word": "3D",
-          "guess": "IRANIAN"
-        },
-        {
-          "word": "7A",
-          "guess": "BALI"
-        },
-        {
-          "word": "2D",
-          "guess": "BELFAST"
-        },
-        {
-          "word": "4D",
-          "guess": "LONDON"
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 7
+      "words_solved": 4
     }
   ]
 }
